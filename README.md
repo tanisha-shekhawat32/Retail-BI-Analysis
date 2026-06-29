@@ -129,7 +129,6 @@ Retail-BI-Analysis/
 
 ## 👩‍💻 Author
 **Tanisha Shekhawat**  
-B.Tech — Information Technology | CGPA: 8.1  
 📧 tanishashekhawat69@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/tanishas19)  
 🐙 [GitHub](https://github.com/tanisha-shekhawat32)
